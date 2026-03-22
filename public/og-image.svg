@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#F4F4F8"/>
+  <circle cx="964" cy="154" r="160" fill="#E5CF46" fill-opacity="0.2"/>
+  <circle cx="188" cy="536" r="220" fill="#116FBE" fill-opacity="0.14"/>
+  <path d="M600 105L770 275L600 445L430 275L600 105Z" fill="#116FBE"/>
+  <path d="M600 148L727 275L600 402L473 275L600 148Z" fill="#EE1715"/>
+  <path d="M600 90V460" stroke="#E5CF46" stroke-width="26" stroke-linecap="round"/>
+  <circle cx="600" cy="275" r="22" fill="#E5CF46"/>
+  <text x="120" y="545" fill="#111827" font-size="62" font-family="Arial, Helvetica, sans-serif">Quantum Computing Society of the Philippines</text>
+</svg>
